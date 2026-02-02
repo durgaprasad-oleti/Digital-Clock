@@ -1,0 +1,24 @@
+body{
+    background-image: url(spiderman1.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: monospace;
+    margin: 0;
+}
+#clock-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+#clock{
+    font-size: 5rem;
+    font-weight: bold;
+    color: white;
+    backdrop-filter: blur(5px);
+    text-align: center;
+    background-color: hsla(0, 100%, 58%, 0.1);
+    width: 100%;
+}
